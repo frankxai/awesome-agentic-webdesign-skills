@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "name": "awesome-agentic-webdesign-skills-registry",
+  "version": "1.0.0",
+  "canonicalSource": "https://github.com/frankxai/claude-skills-library",
+  "license": "MIT",
+  "entries": [
+    {
+      "name": "agentic-web-readiness",
+      "path": "skills/agentic-web-readiness",
+      "canonicalPath": "free-skills/agentic-web-readiness",
+      "category": "agentic-discovery",
+      "version": "1.0.0",
+      "license": "MIT",
+      "description": "Implement and audit the six-pillar agent-ready web discovery stack on Next.js and edge sites: llms.txt index, Accept text/markdown content negotiation with Vary headers, RFC 9727 /.well-known/api-catalog and HTTP Link relations, A2A /.well-known/agent-card.json, MCP Server Card /.well-known/mcp.json, JSON-LD @graph, and explicit AI crawler robots.txt policies. Use when making a website discoverable by AI agents, auditing agent readiness, or building Ora and Vercel agent-ready endpoints."
+    },
+    {
+      "name": "cinematic-refero-webdesign",
+      "path": "skills/cinematic-refero-webdesign",
+      "canonicalPath": "free-skills/cinematic-refero-webdesign",
+      "category": "design-engineering",
+      "version": "1.0.0",
+      "license": "MIT",
+      "description": "Engineer reference-locked, anti-slop web interfaces using Refero reference locks, semantic token role preservation, static-first React Server Component visual hierarchy, a single 120-240ms choreography budget, and prefers-reduced-motion storyboard parity. Use when designing flagship landing pages, product surfaces, or design systems that must avoid generic AI UI averaging."
+    },
+    {
+      "name": "nextjs-shadcn-registry-architect",
+      "path": "skills/nextjs-shadcn-registry-architect",
+      "canonicalPath": "free-skills/nextjs-shadcn-registry-architect",
+      "category": "component-distribution",
+      "version": "1.0.0",
+      "license": "MIT",
+      "description": "Architect, validate, and serve decentralized shadcn Registry v2 manifests (/r/registry.json and /r/<item>.json) on Next.js 16 App Router for single-command npx shadcn@latest add distribution. Use when publishing custom UI components, blocks, hooks, CSS token themes, or agent-installable design systems via a self-hosted shadcn registry."
+    },
+    {
+      "name": "vercel-ui-sdk-agent-bridge",
+      "path": "skills/vercel-ui-sdk-agent-bridge",
+      "canonicalPath": "free-skills/vercel-ui-sdk-agent-bridge",
+      "category": "in-app-agent-ui",
+      "version": "1.0.0",
+      "license": "MIT",
+      "description": "Deconstruct client UI into headless primitive behavior machines and expose an @ui-sdk/core-compatible createAgent({ state, snapshot, act, query, allow }) runtime bridge so agents inspect and drive UI state deterministically without brittle DOM selectors or screenshot scraping. Use when making React or Next.js components agent-operable, decoupling behavior from styling, or building deterministic in-app copilot bridges."
+    },
+    {
+      "name": "webmcp-browser-tools",
+      "path": "skills/webmcp-browser-tools",
+      "canonicalPath": "free-skills/webmcp-browser-tools",
+      "category": "browser-agent-tools",
+      "version": "1.0.0",
+      "license": "MIT",
+      "description": "Register schema-validated document.modelContext (and navigator.modelContext fallback) WebMCP browser tools with fail-closed Doctrine-0 allow guardrails that block cookie and storage exfiltration, unauthorized checkout execution, and untrusted DOM prompt injection. Use when exposing client-side WebMCP tools to AI browsers, integrating modelContext.registerTool, or auditing browser-agent tool security."
+    }
+  ]
+}
