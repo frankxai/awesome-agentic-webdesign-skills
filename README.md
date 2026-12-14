@@ -1,27 +1,32 @@
 <div align="center">
 
 <a href="https://www.frankx.ai/agent-ready">
-  <img src="assets/banner.svg" alt="Awesome Agentic Webdesign Skills banner" width="100%" />
+  <img src="assets/hero.jpg" alt="Awesome Agentic Webdesign Skills — Obsidian & Glass Dual-Audience Studio" width="100%" />
 </a>
+
+<br />
+
+<img src="assets/banner.svg" alt="Awesome Agentic Webdesign Skills — Built on SIP" width="100%" />
 
 <br /><br />
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-09111a?style=for-the-badge&logo=open-source-initiative&logoColor=white)](LICENSE)
 [![Built on SIP](https://img.shields.io/badge/Protocol-Built_on_SIP-0057ff?style=for-the-badge&logo=sparkles&logoColor=white)](https://github.com/frankxai/claude-skills-library)
-[![Skills](https://img.shields.io/badge/Skills-5_Evaluated-10b981?style=for-the-badge&logo=checkmarx&logoColor=white)](#included-skills)
+[![Skills](https://img.shields.io/badge/Skills-5_Evaluated-10b981?style=for-the-badge&logo=checkmarx&logoColor=white)](#the-five-skills)
 [![Next.js 16](https://img.shields.io/badge/Next.js-16_App_Router-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org)
 [![shadcn/ui](https://img.shields.io/badge/shadcn-Registry_v2-18181b?style=for-the-badge&logo=shadcnui&logoColor=white)](https://ui.shadcn.com/docs/registry)
 
 <p>
   <a href="https://www.frankx.ai/agent-ready"><img src="https://img.shields.io/badge/Live_Studio-frankx.ai%2Fagent--ready-0057ff?style=flat-square&logo=vercel&logoColor=white" alt="FrankX Agent-Ready Studio" /></a>
   <a href="https://starlightintelligence.ai/agent-ready"><img src="https://img.shields.io/badge/Live_Workbench-starlightintelligence.ai%2Fagent--ready-0f172a?style=flat-square&logo=cloudflare&logoColor=white" alt="Starlight Agent-Ready Workbench" /></a>
-  <a href="https://docs.starlightintelligence.ai/agentic-web-standard"><img src="https://img.shields.io/badge/Docs-Agentic_Web_Standard-0ea5e9?style=flat-square&logo=readthedocs&logoColor=white" alt="Agentic Web Standard Docs" /></a>
+  <a href="https://docs.starlightintelligence.ai/agentic-web-standard"><img src="https://img.shields.io/badge/Standard_Docs-Agentic_Web_Standard-0ea5e9?style=flat-square&logo=readthedocs&logoColor=white" alt="Agentic Web Standard Docs" /></a>
   <a href="https://starlightintelligence.academy/academy/agentic-web"><img src="https://img.shields.io/badge/Field_Lab-Starlight_Academy-6366f1?style=flat-square&logo=academia&logoColor=white" alt="Starlight Academy Field Lab" /></a>
 </p>
 
 <p>
   <a href="#30-second-quickstart">Quickstart</a> ·
-  <a href="#included-skills">Included Skills</a> ·
+  <a href="#meet-the-specialist-crew">Specialist Crew</a> ·
+  <a href="#the-five-skills">Skills</a> ·
   <a href="#built-with--aligned-standards">Standards & Ecosystem</a> ·
   <a href="#6-pillar-architecture">Architecture</a> ·
   <a href="#companion-repositories">Companion Repos</a>
@@ -31,36 +36,83 @@
 
 ---
 
-Most websites still greet coding agents and browser assistants with hydrated layout chrome, fragile CSS selectors, and unpartitioned caches. **Awesome Agentic Webdesign Skills** packages evaluated, machine-installable `SKILL.md` workflows and verification checklists to make web apps **reference-locked, machine-discoverable, and fail-closed agent-operable**—while keeping checkout, credentials, and publishing human-gated.
+### Bring a wild product idea. Leave with a site both humans love and coding agents can actually verify.
+
+Most websites still greet visiting agents with a wall of hydrated markup, brittle CSS selectors, and unpartitioned caches. **Awesome Agentic Webdesign Skills** turns your coding agent into a dual-audience systems architect—pairing **reference-locked visual craft** with **RFC 9727 discovery, SEP-2127 MCP cards, W3C WebMCP browser tools, zero-dependency `shadcn /r/*.json` registries, and fail-closed human approval gates.**
+
+---
 
 ## 30-Second Quickstart
 
 Install directly into **Claude Code, Codex, Gemini CLI, Antigravity, Cursor, or OpenCode**:
 
 ```bash
-# Install all 5 webdesign & Agentic Web skills from this repository
+# Install all 5 Agentic Webdesign skills
 npx skills add frankxai/awesome-agentic-webdesign-skills
 
-# Or install individual skills from the upstream canonical catalog
-npx skills add frankxai/claude-skills-library --skill agentic-web-readiness
-```
-
-Install the companion zero-dependency **Next.js 16 + shadcn Registry v2** templates into your project:
-
-```bash
+# Install the zero-dependency Next.js 16 + shadcn Registry v2 bridge & flagship block
 npx shadcn@latest add https://www.frankx.ai/r/agent-bridge.json
 npx shadcn@latest add https://www.frankx.ai/r/agent-ready-flagship.json
 ```
 
 ---
 
-## Built With & Aligned Standards
+## Meet the Specialist Crew
 
-This catalog builds on open web protocols, modern React tooling, and reference implementations across the Starlight & FrankX production stack:
+> *"Different minds. Working together."* Each skill in this catalog reflects a distinct craft discipline from the **Starlight Intelligence** specialist roster—so your agent knows when to reach for visual taste, protocol precision, or fail-closed security.
 
 <div align="center">
 
-| Protocol / Runtime | Role in the 6-Pillar Stack | Specification / Reference |
+<table>
+  <tr>
+    <td align="center" width="20%">
+      <img src="assets/characters/astra-sovereign.webp" width="96" alt="Astra — Sovereign Orchestrator" /><br />
+      <strong>Astra</strong><br />
+      <sub>Orchestrator · Queen</sub><br />
+      <sub><em>Routes the 6-pillar workflow & keeps humans in charge of money and keys.</em></sub>
+    </td>
+    <td align="center" width="20%">
+      <img src="assets/characters/lattice-interoperability-architect.webp" width="96" alt="Lattice — Interoperability Architect" /><br />
+      <strong>Lattice</strong><br />
+      <sub>Discovery & Protocols</sub><br />
+      <sub><a href="skills/agentic-web-readiness/SKILL.md"><code>agentic-web-readiness</code></a></sub><br />
+      <sub><em>RFC 9727, SEP-2127 &amp; <code>Vary: Accept</code> twins.</em></sub>
+    </td>
+    <td align="center" width="20%">
+      <img src="assets/characters/pixel-web-experience-architect.webp" width="96" alt="Pixel — Web Experience Architect" /><br />
+      <strong>Pixel</strong><br />
+      <sub>Visual Craft &amp; Motion</sub><br />
+      <sub><a href="skills/cinematic-refero-webdesign/SKILL.md"><code>cinematic-refero-webdesign</code></a></sub><br />
+      <sub><em>Reference-locked UI, WCAG AA contrast &amp; calm motion.</em></sub>
+    </td>
+    <td align="center" width="20%">
+      <img src="assets/characters/tess-system-designer.webp" width="96" alt="Tess — System Designer" /><br />
+      <strong>Tess</strong><br />
+      <sub>Registries &amp; State</sub><br />
+      <sub><a href="skills/nextjs-shadcn-registry-architect/SKILL.md"><code>nextjs-shadcn-registry</code></a></sub><br />
+      <sub><em>Zero-dependency <code>/r/*.json</code> blocks &amp; Next.js 16.</em></sub>
+    </td>
+    <td align="center" width="20%">
+      <img src="assets/characters/aegis-trust-conductor.webp" width="96" alt="Aegis — Trust Conductor" /><br />
+      <strong>Aegis</strong><br />
+      <sub>Fail-Closed Boundaries</sub><br />
+      <sub><a href="skills/webmcp-browser-tools/SKILL.md"><code>webmcp-browser-tools</code></a></sub><br />
+      <sub><em><code>deepFreeze</code> snapshots, <code>AbortSignal</code> &amp; human gates.</em></sub>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+---
+
+## Built With & Aligned Standards
+
+Grounded in open web specifications, modern React tooling, and live production deployments across **FrankX** and **Starlight Intelligence**:
+
+<div align="center">
+
+| Ecosystem / Standard | Role in the 6-Pillar Stack | Specification / Live Reference |
 |---|---|---|
 | ![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white) | Server-first RSC hierarchy, async params, route handlers | [nextjs.org](https://nextjs.org) |
 | ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-18181b?style=flat-square&logo=shadcnui&logoColor=white) | Build-time `/r/*.json` manifests with zero npm dependencies | [ui.shadcn.com/docs/registry](https://ui.shadcn.com/docs/registry) |
@@ -75,9 +127,9 @@ This catalog builds on open web protocols, modern React tooling, and reference i
 
 ---
 
-## Included Skills
+## The Five Skills
 
-Every skill ships with a `SKILL.md` workflow, a deterministic [`references/checklist.md`](rubrics/agent-readiness-2026-rubric.md), and three evaluation suites (`evals/cases.yaml`, `should-trigger`, `should-not-trigger`).
+Every skill ships with a complete `SKILL.md` workflow, a deterministic verification checklist, and three evaluation suites (`cases.yaml`, `should-trigger`, `should-not-trigger`).
 
 | Skill | Core Capability | Verification & Evals |
 |---|---|---|
@@ -88,10 +140,9 @@ Every skill ships with a `SKILL.md` workflow, a deterministic [`references/check
 | **[`webmcp-browser-tools`](skills/webmcp-browser-tools/SKILL.md)** | W3C WebMCP (`document.modelContext ?? navigator.modelContext`) tools with Zod `.strict()`, `AbortSignal` cleanup, and human confirmation gates | [Checklist](skills/webmcp-browser-tools/references/checklist.md) · [Evals](skills/webmcp-browser-tools/evals/cases.yaml) |
 
 <details>
-<summary><strong>Inspect install commands per skill & local validation</strong></summary>
+<summary><strong>Install individual skills or run local validation</strong></summary>
 
 ```bash
-# Individual installs from this repo
 npx skills add frankxai/awesome-agentic-webdesign-skills --skill agentic-web-readiness
 npx skills add frankxai/awesome-agentic-webdesign-skills --skill cinematic-refero-webdesign
 npx skills add frankxai/awesome-agentic-webdesign-skills --skill nextjs-shadcn-registry-architect
