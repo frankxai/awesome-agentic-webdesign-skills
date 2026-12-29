@@ -1,0 +1,23 @@
+{
+  "$schema": "https://frankx.ai/schemas/vis-provenance-sidecar.schema.json",
+  "asset_id": "awesome-agentic-webdesign-skills-readme-hero",
+  "image_path": "assets/readme/hero.webp",
+  "source_method": "crop-of-existing-generated-image",
+  "provider": "OpenAI",
+  "model": "ChatGPT image generation (exact model not recorded in the export)",
+  "prompt": null,
+  "prompt_note": "Not recovered. The image comes from the owner's ChatGPT export of 2026-11-28.",
+  "source_sha256": "b6e6daea9cb3313445ed12bf4c93dd4b0bb117f672cf1f19c49f7a2dd55faec1",
+  "sha256": "8186f5a2059c246b072c289fbf75e3c3e6f1624993ff00175de757896328c65e",
+  "alt": "Mini Frank, two designers and the robot crew compare a page layout with printed references",
+  "viewport": {
+    "width": 1600,
+    "height": 720
+  },
+  "rights_status": "generated-owned",
+  "rights": "All rights reserved, Frank Riemer. Not covered by the repository license. See assets/readme/NOTICE.md",
+  "agent": {
+    "coding_agent": "claude-code"
+  },
+  "timestamp": "2026-12-29T00:00:00Z"
+}

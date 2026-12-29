@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://www.frankx.ai/agent-ready">
-  <img src="assets/hero.jpg" alt="Awesome Agentic Webdesign Skills" width="100%" />
+  <img src="assets/readme/hero.webp" width="100%" alt="Mini Frank, two designers and the robot crew compare a page layout with printed references">
 </a>
 
 <h1>Awesome Agentic Webdesign Skills</h1>
