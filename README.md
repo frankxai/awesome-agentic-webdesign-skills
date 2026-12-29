@@ -73,6 +73,18 @@ npx shadcn@latest add https://www.frankx.ai/r/agent-ready-flagship.json
 </table>
 </div>
 
+## External skills worth installing
+
+Maintained by others, checked 2026-12-29. We read the licence and skill files but did not benchmark the results.
+
+| Project | Licence | Reach for it when | Know before installing |
+| --- | --- | --- | --- |
+| [modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) | Apache-2.0 | The agent uses an outdated pattern where the browser now has a native feature | Installs and searches through `npx` |
+| [web-quality-skills](https://github.com/addyosmani/web-quality-skills) | MIT | You need one pass over accessibility, Core Web Vitals and SEO | Lab checks do not replace field data |
+| [Front-End Checklist](https://github.com/thedaviddias/Front-End-Checklist) | MIT | You want a single named rule checked, fixed and explained | About 390 rules; load a few at a time |
+| [A2UI](https://github.com/a2ui-project/a2ui) | Apache-2.0 | An agent should send interface layouts that your own components render | A protocol with renderers, not a style guide |
+| [OpenUI](https://github.com/thesysdev/openui) | MIT | You need generated UI to render correctly while it streams | Has a written spec and test fixtures |
+
 ## Ecosystem & References
 
 Built for **Next.js 16**, **shadcn/ui Registry v2**, **Vercel UI SDK**, **MCP (SEP-2127)**, **W3C WebMCP**, **IETF RFC 9727**, and **Cloudflare Workers**:
